@@ -55,3 +55,6 @@ class ItemResponse(BaseModel):
 
     class Config:
         from_attributes = True
+    
+class BorrowDecision(BaseModel):
+    status: str

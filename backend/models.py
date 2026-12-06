@@ -44,3 +44,4 @@ class BorrowRequest(Base):
     status = Column(String, default="Pending")
 
     request_date = Column(DateTime, default=datetime.utcnow)
+    return_date = Column(DateTime, nullable=True)
